@@ -1,13 +1,136 @@
+/* Base */
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: 'Poppins', sans-serif;
+  background: #fdfdfd;
+  color: #333;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #a8dadc, #cdb4db);
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  font-weight: 500;
+}
+.navbar-brand {
+  font-weight: 700;
+  color: #fff !important;
+}
+.nav-link {
+  color: #fff !important;
+  margin: 0 8px;
+  transition: all 0.3s ease;
+}
+.nav-link:hover {
+  color: #fdfdfd !important;
+  transform: translateY(-2px);
+}
+
+/* Profile Section */
+.profile-container {
+  padding: 80px 20px;
+}
+
+/* Profile Photo */
+.profile-img {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;       /* keeps face centered */
+  border-radius: 50%;      /* circle */
+  border: 6px solid #f6a6b2; /* pastel border */
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.profile-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Gradient Name Styling */
+.profile-name {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  background: linear-gradient(90deg, #f6a6b2, #a8dadc, #cdb4db, #bde0fe);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  animation: gradient-move 5s infinite alternate;
+}
+@keyframes gradient-move {
+  from { background-position: 0%; }
+  to { background-position: 100%; }
+}
+
+/* Social Icons */
+.social-icons svg {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.social-icons svg:hover {
+  transform: scale(1.2);
+  opacity: 0.8;
+}
+
+/* Profile Buttons */
+.profile-buttons .btn {
+  min-width: 160px;
+  padding: 12px 20px;
+  font-weight: 500;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+.profile-buttons .btn-primary {
+  background-color: #6c63ff;
+  border: none;
+}
+.profile-buttons .btn-outline-dark {
+  border-color: #6c63ff;
+  color: #6c63ff;
+}
+.profile-buttons .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Portfolio Section */
+h2 {
+  font-weight: 700;
+  color: #6c63ff;
+}
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  background: #bde0fe;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+.project-card .btn-primary {
+  background-color: #f6a6b2;
+  border: none;
+}
+.project-card .btn-primary:hover {
+  background-color: #cdb4db;
+}
+
+/* Contact Section */
+.contact-container {
+  padding: 60px 20px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+form label {
+  font-weight: 500;
+}
+form .btn {
+  background-color: #6c63ff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+}
+form .btn:hover {
+  background-color: #f6a6b2;
+  transform: translateY(-2px);
 }
